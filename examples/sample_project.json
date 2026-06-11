@@ -1,0 +1,49 @@
+{
+  "name": "Documentation Generator Tool",
+  "type": "CLI Tool",
+  "version": "0.1.0",
+  "summary": "Generates structured markdown documentation from project metadata.",
+  "purpose": "Standardize and automate documentation generation across a local tool ecosystem.",
+  "features": [
+    "Generate README files",
+    "Generate project overview documents",
+    "Generate technical spec documents"
+  ],
+  "inputs": [
+    "Structured JSON project definition"
+  ],
+  "outputs": [
+    "Markdown documentation files"
+  ],
+  "dependencies": [
+    "Python 3.11+"
+  ],
+  "setup_steps": [
+    "Install project requirements",
+    "Prepare a project JSON file",
+    "Run the generator with a selected template"
+  ],
+  "usage_steps": [
+    "Choose an input JSON file",
+    "Select one template or all templates",
+    "Generate markdown documentation"
+  ],
+  "file_structure": [
+    "main.py",
+    "src/",
+    "templates/",
+    "examples/",
+    "output/"
+  ],
+  "known_limitations": [
+    "Markdown only in v1",
+    "No GUI in v1",
+    "Template customization is code-based"
+  ],
+  "future_improvements": [
+    "DOCX export",
+    "PDF export",
+    "GUI frontend",
+    "Integration with source-of-truth tool"
+  ]
+}
